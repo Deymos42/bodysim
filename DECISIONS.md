@@ -23,3 +23,11 @@ Ambigüedades resueltas con la opción más simple.
     local sin depender del nombre del repo.
 12. **Pages activado por la API de GitHub** antes de subir el workflow, para que el
     primer despliegue no falle.
+13. **Solo PC con WebGPU** (2026-12-26, decisión del usuario). Anula el punto 5 y la parte
+    de WebGL2 del punto 4. El código de M0 todavía acepta `?backend=cpu` y arranca sin
+    WebGPU; se corrige en la tarea 3, porque este encargo no tocaba `src/`.
+14. **Se conserva "menos de 8 ms de CPU por frame"**, que el usuario no mencionó. Con la
+    física en GPU no choca con el tope de partículas.
+15. **El tope de 6000 partículas es para todo**: tela, tejido blando y cuerdas juntos.
+16. **`hotspots.json` no se toca.** Lo que le falta al motor (posición de cada zona,
+    umbrales del medidor) vive en `girls/<id>.json` y `modes.json`.

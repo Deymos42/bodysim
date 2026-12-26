@@ -24,3 +24,18 @@ sombras.
 
 ¿Qué prenda debe ser la primera tela simulada (falda, camiseta, capa, vestido) y con
 qué aspecto de tejido y color?
+
+## 5. Las 5 prendas — PENDIENTE
+
+El GDD propone camiseta, sujetador, falda, bragas y medias. ¿Son esas? ¿Qué tejido, color y
+ajuste lleva cada una? Incluye y amplía la pregunta 4.
+
+## 6. Marcas en la piel — PENDIENTE
+
+`hotspots.json` usa tres: `enrojecida`, `mano` y `dientes`. ¿Qué intensidad y duración deben
+tener, y quieres también el surco de la cuerda?
+
+## 7. Personaje — PENDIENTE
+
+¿Cómo es la primera protagonista (edad, siempre adulta; estatura, complexión, piel, pelo)?
+¿De dónde saldrá su modelo? Ver "Arte y reparto" en `docs/GDD.md`.
