@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>bodysim</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <dl id="hud">
+      <dt>fps</dt>
+      <dd id="hud-fps">–</dd>
+      <dt>física</dt>
+      <dd id="hud-physics">–</dd>
+      <dt>modo</dt>
+      <dd id="hud-backend">detectando…</dd>
+    </dl>
+    <p id="error" role="alert" hidden></p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
