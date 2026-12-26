@@ -1,0 +1,133 @@
+[
+  {
+    "id": "teta_der",
+    "nombre": "Teta derecha",
+    "malla": "breast_R",
+    "gestos": ["acariciar", "agarrar", "apretar", "masajear", "bofetada", "morder"],
+    "requisitos": [],
+    "cooldown": 0.5,
+    "reacciones": [
+      {"gesto": "acariciar", "linea": "Mmm… así, despacio. Que se me eriza la piel.", "cara": "ojos_cerrados", "cuerpo": "piel_erizada", "vibracion": 0},
+      {"gesto": "agarrar", "linea": "¿Te gusta cómo rebota, eh? Pues aprieta más.", "cara": "picara", "cuerpo": "rebote", "vibracion": 0},
+      {"gesto": "apretar", "linea": "¡Uf! No la aplastes, bruto… bueno, sí, aplástala.", "cara": "labio_mordido", "cuerpo": "hundimiento", "vibracion": 25},
+      {"gesto": "bofetada", "linea": "¡Auh! ¡Otra! Y que se note.", "cara": "sorpresa", "cuerpo": "onda", "vibracion": 80, "marca": "enrojecida"}
+    ]
+  },
+  {
+    "id": "teta_izq",
+    "nombre": "Teta izquierda",
+    "malla": "breast_L",
+    "gestos": ["acariciar", "agarrar", "apretar", "masajear", "bofetada", "morder"],
+    "requisitos": [],
+    "cooldown": 0.5,
+    "reacciones": [
+      {"gesto": "acariciar", "linea": "Esa también es mía, ¿eh? No te olvides de la otra.", "cara": "picara", "cuerpo": "piel_erizada", "vibracion": 0},
+      {"gesto": "morder", "linea": "¡Mmm! Mordiscos, me gusta. Me dejas la marca.", "cara": "labio_mordido", "cuerpo": "arcada", "vibracion": 30},
+      {"gesto": "bofetada", "linea": "¡Eh! Al final te voy a tener que sujetar las manos.", "cara": "dientes", "cuerpo": "onda", "vibracion": 80, "marca": "enrojecida"}
+    ]
+  },
+  {
+    "id": "pezon_der",
+    "nombre": "Pezón derecho",
+    "malla": "breast_R",
+    "gestos": ["acariciar", "pinzar", "girar", "chupar", "lamer"],
+    "requisitos": ["top_fuera"],
+    "cooldown": 0.4,
+    "reacciones": [
+      {"gesto": "pinzar", "linea": "¡Ah! Cabrón, que es sensible…", "cara": "rubor", "cuerpo": "arqueo", "vibracion": 40},
+      {"gesto": "girar", "linea": "¡Uy, uy, cuidado! Te juro que te la cobro.", "cara": "sonrisa_oblicua", "cuerpo": "temblor", "vibracion": 60},
+      {"gesto": "chupar", "linea": "Mmm… sigue, ahí, no pares.", "cara": "ojos_cerrados", "cuerpo": "jadeo", "vibracion": 0}
+    ]
+  },
+  {
+    "id": "pezon_izq",
+    "nombre": "Pezón izquierdo",
+    "malla": "breast_L",
+    "gestos": ["acariciar", "pinzar", "girar", "chupar", "lamer"],
+    "requisitos": ["top_fuera"],
+    "cooldown": 0.4,
+    "reacciones": [
+      {"gesto": "pinzar", "linea": "¡Ese también! ¿Y si lo pillas con los dos dedos?", "cara": "rubor", "cuerpo": "arqueo", "vibracion": 40},
+      {"gesto": "lamer", "linea": "¡Qué lengua tienes… te dejo, te dejo.", "cara": "ojos_cerrados", "cuerpo": "jadeo", "vibracion": 0}
+    ]
+  },
+  {
+    "id": "cuello",
+    "nombre": "Cuello",
+    "malla": "neck",
+    "gestos": ["morder", "lamer", "soplar", "collar"],
+    "requisitos": [],
+    "cooldown": 0.6,
+    "reacciones": [
+      {"gesto": "soplar", "linea": "¿Qué haces? Ahí me pones la piel de gallina.", "cara": "sorpresa", "cuerpo": "encogida", "vibracion": 15},
+      {"gesto": "morder", "linea": "Cuidado con los dientes… me gusta.", "cara": "labio_mordido", "cuerpo": "arqueo", "vibracion": 30},
+      {"gesto": "collar", "linea": "Si me pones eso, ya no me sueltas, ¿verdad?", "cara": "sumisa", "cuerpo": "quieta", "vibracion": 0}
+    ]
+  },
+  {
+    "id": "nalga_der",
+    "nombre": "Nalga derecha",
+    "malla": "glute_R",
+    "gestos": ["agarrar", "apretar", "bofetada", "morder"],
+    "requisitos": [],
+    "cooldown": 0.4,
+    "reacciones": [
+      {"gesto": "agarrar", "linea": "Menudo puñado, ¿eh? No me sueltes.", "cara": "picara", "cuerpo": "rebote", "vibracion": 0},
+      {"gesto": "bofetada", "linea": "¡Crack! ¡Así, más fuerte!", "cara": "dientes", "cuerpo": "onda", "vibracion": 90, "marca": "mano"}
+    ]
+  },
+  {
+    "id": "nalga_izq",
+    "nombre": "Nalga izquierda",
+    "malla": "glute_L",
+    "gestos": ["agarrar", "apretar", "bofetada", "morder"],
+    "requisitos": [],
+    "cooldown": 0.4,
+    "reacciones": [
+      {"gesto": "bofetada", "linea": "¡La otra también! Que se note lo cachondo que estás.", "cara": "dientes", "cuerpo": "onda", "vibracion": 90, "marca": "mano"},
+      {"gesto": "morder", "linea": "¡Ay! ¿Me estás marcando ya los dientes?", "cara": "rubor", "cuerpo": "temblor", "vibracion": 40, "marca": "dientes"}
+    ]
+  },
+  {
+    "id": "estomago",
+    "nombre": "Barriga",
+    "malla": "torso",
+    "gestos": ["acariciar", "besar", "soplar", "masajear"],
+    "requisitos": [],
+    "cooldown": 0.7,
+    "reacciones": [
+      {"gesto": "acariciar", "linea": "Me estás poniendo nerviosa, ¿lo sabes?", "cara": "rubor", "cuerpo": "respira_hondo", "vibracion": 0},
+      {"gesto": "soplar", "linea": "Ay, no, ahí no. Me da cosquillas y luego pasa lo que pasa.", "cara": "risa", "cuerpo": "estremecida", "vibracion": 10}
+    ]
+  },
+  {
+    "id": "muslo_der",
+    "nombre": "Muslo derecho",
+    "malla": "thigh_R",
+    "gestos": ["acariciar", "apretar", "morder", "lamer", "agarrar"],
+    "requisitos": [],
+    "cooldown": 0.5,
+    "reacciones": [
+      {"gesto": "acariciar", "linea": "Sube… sube, no te cortes.", "cara": "ojos_cerrados", "cuerpo": "temblor", "vibracion": 0},
+      {"gesto": "agarrar", "linea": "Así, ábreme las piernas… vale.", "cara": "sumisa", "cuerpo": "apertura", "vibracion": 0}
+    ]
+  },
+  {
+    "id": "clitoris",
+    "nombre": "Clítoris",
+    "malla": "pelvis",
+    "gestos": ["frotar", "circular", "vibrar", "lamer"],
+    "requisitos": ["bragas_fuera"],
+    "cooldown": 0.3,
+    "reacciones": [
+      {"gesto": "frotar", "linea": "¡Ay, sí… justo ahí, hazlo más rápido!", "cara": "ojos_en_blanco", "cuerpo": "espasmo", "vibracion": 50},
+      {"gesto": "circular", "linea": "Así, en círculos… no pares, no pares.", "cara": "jadeo", "cuerpo": "cadera", "vibracion": 30},
+      {"gesto": "lamer", "linea": "¡Méteme la lengua, guarrón!", "cara": "rubor", "cuerpo": "cadera", "vibracion": 0},
+      {"gesto": "vibrar", "linea": "No… no puedo más, me tiemblan las piernas…", "cara": "boca_abierta", "cuerpo": "orgasmo", "vibracion": 100}
+    ]
+  },
+  {"id": "vulva", "nombre": "Vulva", "malla": "pelvis", "gestos": ["acariciar", "meterse_dedo", "lamer", "frotar"], "requisitos": ["bragas_fuera"], "cooldown": 0.4, "reacciones": [{"gesto": "meterse_dedo", "linea": "¡Mmm! Me estás mojada, ¿notas lo mojada que estoy?", "cara": "boca_abierta", "cuerpo": "cadera", "vibracion": 40}]},
+  {"id": "muñeca_der", "nombre": "Muñeca derecha", "malla": "hand_R", "gestos": ["sujetar", "atar", "tirar"], "requisitos": [], "cooldown": 0.5, "reacciones": [{"gesto": "atar", "linea": "Mmm, esposada… ¿y ahora qué vas a hacerme?", "cara": "desafiante", "cuerpo": "tirón", "vibracion": 0}]},
+  {"id": "muñeca_izq", "nombre": "Muñeca izquierda", "malla": "hand_L", "gestos": ["sujetar", "atar", "tirar"], "requisitos": [], "cooldown": 0.5, "reacciones": [{"gesto": "atar", "linea": "¿Las dos a la vez? Vaya, me estás atando de verdad.", "cara": "sumisa", "cuerpo": "tirón", "vibracion": 0}]},
+  {"id": "zona_clitoris_bdsm", "nombre": "Clítoris (atenazado)", "malla": "pelvis", "gestos": ["apretar", "tirar", "vibrar"], "requisitos": ["nudo_hecho", "pinza_roja"], "cooldown": 0.2, "reacciones": [{"gesto": "apretar", "linea": "¿Puedo correrme ya? Por favor… por favor…", "cara": "suplicante", "cuerpo": "temblor", "vibracion": 70}, {"gesto": "tirar", "linea": "¡Ahhh! ¡Sí, tira, tira!", "cara": "grito", "cuerpo": "arqueo", "vibracion": 120}]}
+]
